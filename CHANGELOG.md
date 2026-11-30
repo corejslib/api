@@ -1,5 +1,13 @@
 # Changelog
 
+### v2.10.72 (2026-11-30)
+
+**Other changes**:
+
+- chore: lint (● [fd47ec6](https://github.com/corejslib/api/commit/fd47ec6); 👬 zdm)
+
+Compare with the previous release: [v2.10.71...v2.10.72](https://github.com/corejslib/api/compare/v2.10.71...v2.10.72)
+
 ### v2.10.71 (2026-11-05)
 
 **Bug fixes:**
